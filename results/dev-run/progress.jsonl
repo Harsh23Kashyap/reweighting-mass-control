@@ -1,0 +1,4 @@
+{"trial": 100, "method": "ours", "returncode": 0, "seconds": 3170.905, "stdout": "{\"method\": \"ours\", \"trial\": 100, \"test_error\": 0.041999995708465576, \"seconds\": 3167.2}"}
+{"trial": 100, "method": "baseline", "returncode": 0, "seconds": 1990.559, "stdout": "{\"method\": \"baseline\", \"trial\": 100, \"test_error\": 0.28200000524520874, \"seconds\": 1987.7}"}
+{"trial": 101, "method": "ours", "returncode": 0, "seconds": 2365.509, "stdout": "{\"method\": \"ours\", \"trial\": 101, \"test_error\": 0.0339999794960022, \"seconds\": 2362.6}"}
+{"trial": 101, "method": "baseline", "returncode": 0, "seconds": 901.759, "stdout": "{\"method\": \"baseline\", \"trial\": 101, \"test_error\": 0.24400001764297485, \"seconds\": 899.7}"}

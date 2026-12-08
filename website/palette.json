@@ -1,0 +1,16 @@
+{"pairs": [
+ {"name": "light ink on paper", "fg": "#1c1f26", "bg": "#f6f5f1", "kind": "text"},
+ {"name": "light muted on paper", "fg": "#4f5562", "bg": "#f6f5f1", "kind": "text"},
+ {"name": "light accent text on paper", "fg": "#2f4f86", "bg": "#f6f5f1", "kind": "text"},
+ {"name": "light accent mark on chart panel", "fg": "#7090c1", "bg": "#ffffff", "kind": "ui"},
+ {"name": "light control mark on paper", "fg": "#9a5b16", "bg": "#f6f5f1", "kind": "ui"},
+ {"name": "light baseline mark on paper", "fg": "#6b707a", "bg": "#f6f5f1", "kind": "ui"},
+ {"name": "light button text on accent text", "fg": "#ffffff", "bg": "#2f4f86", "kind": "text"},
+ {"name": "dark ink on ground", "fg": "#ecebe6", "bg": "#15171c", "kind": "text"},
+ {"name": "dark muted on ground", "fg": "#b4b8c2", "bg": "#15171c", "kind": "text"},
+ {"name": "dark accent text on ground", "fg": "#a9c0e6", "bg": "#15171c", "kind": "text"},
+ {"name": "dark accent mark on ground", "fg": "#8fa9d6", "bg": "#15171c", "kind": "ui"},
+ {"name": "dark control mark on ground", "fg": "#d89a52", "bg": "#15171c", "kind": "ui"},
+ {"name": "dark baseline mark on ground", "fg": "#9ea3ad", "bg": "#15171c", "kind": "ui"},
+ {"name": "dark button text on accent", "fg": "#15171c", "bg": "#a9c0e6", "kind": "text"}
+]}

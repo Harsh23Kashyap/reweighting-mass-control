@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Learned example weights against a fixed class weight of the same size</title>
+  <meta name="description" content="An independent check of Learning to Reweight Examples on MNIST 4 vs 9 at a 99.5% majority, with a mass-matched fixed-weight control.">
+  <script type="module" crossorigin src="/reweighting-mass-control/assets/main-DV_ALmjs.js"></script>
+  <link rel="stylesheet" crossorigin href="/reweighting-mass-control/assets/main-CFqutPGn.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <header class="ticket">
+        <div class="ticket-left">
+          <p class="kicker">Learning to Reweight Examples, checked on MNIST 4 vs 9</p>
+          <h1>Do learned example weights beat a fixed class weight of the same size?</h1>
+          <p class="lede">The paper showed that weighting each training example by a one-step lookahead on a small clean set rescues a classifier trained on heavily imbalanced data. We asked whether the learned weights matter, or only their overall size.</p>
+          <p class="finding" id="finding"></p>
+          <p class="control" id="control-result"></p>
+          <p class="example" id="example"></p>
+          <p><a class="action" href="#trials">Inspect a trial and export it</a></p>
+        </div>
+        <figure class="ticket-right chart-panel">
+          <figcaption><h2 id="chart-title">Test error per trial, MNIST 4 vs 9 with class 9 at 99.5% of training images</h2></figcaption>
+          <div id="chart" role="img" aria-labelledby="chart-title" aria-describedby="chart-desc"></div>
+          <p id="chart-desc" class="note"></p>
+          <ul class="key" aria-label="Methods">
+            <li><span class="swatch ours" aria-hidden="true"></span>Learned reweighting (the paper's method, our reimplementation)</li>
+            <li><span class="swatch massmatch" aria-hidden="true"></span>Mass-matched control (our extension)</li>
+            <li><span class="swatch baseline" aria-hidden="true"></span>Plain baseline, no reweighting</li>
+          </ul>
+        </figure>
+      </header>
+
+      <section id="trials" aria-labelledby="trials-title">
+        <h2 id="trials-title">Our extension, one trial at a time: which test images each method got right</h2>
+        <p class="note">Each square is one of the trial's test images, in the saved order. Class labels were not saved with the predictions, so the sheet does not separate class 4 from class 9.</p>
+        <div class="controls">
+          <div class="trial-row" role="group" aria-label="Choose a trial" id="trial-buttons"></div>
+          <div class="play-row">
+            <button type="button" id="play" class="secondary">Play through the trials</button>
+            <button type="button" id="pause" class="secondary">Pause</button>
+            <span id="playstate" class="note" aria-live="polite">paused</span>
+          </div>
+        </div>
+        <div class="sheet-wrap">
+          <div id="sheet" class="chart-panel" role="img" aria-labelledby="compare"></div>
+          <div class="sheet-side">
+            <p id="compare" aria-live="polite"></p>
+            <ul class="key" aria-label="Square meaning">
+              <li><span class="cell-key only-ours" aria-hidden="true"></span>Only the learned reweighting was right</li>
+              <li><span class="cell-key only-control" aria-hidden="true"></span>Only the mass-matched control was right</li>
+              <li><span class="cell-key both-right" aria-hidden="true"></span>Both right</li>
+              <li><span class="cell-key both-wrong" aria-hidden="true"></span>Both wrong</li>
+            </ul>
+            <button type="button" id="export">Export this trial as JSON</button>
+            <p class="note">The export carries the data hash and claim ids; <code>website/tools/check_export.py</code> recomputes every count from the saved predictions and rejects any mismatch.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="disclosures" aria-label="Details">
+        <details>
+          <summary>The paper: what it set out to do and its method</summary>
+          <p>Ren, Zeng, Yang and Urtasun (ICML 2018) set out to train deep networks that survive label noise and class imbalance without hand-tuned weights. At every training step their method takes a tentative gradient step on the current batch, measures how the loss on a small clean, balanced validation set would change, and gives each training example a weight in proportion to how much raising that example's weight would lower the validation loss. Negative weights are clipped to zero and the weights are normalised within the batch. Their imbalance experiment trains a small LeNet to tell MNIST 4 from 9 with one class rare.</p>
+        </details>
+        <details>
+          <summary>Our extension: fixed class weights at the same ratio</summary>
+          <p id="ext-r"></p>
+          <p id="ext-c1"></p>
+          <p id="ext-c2"></p>
+          <p id="ext-c5"></p>
+        </details>
+        <details>
+          <summary>What we reproduced and how close we came</summary>
+          <p>We reimplemented the method in PyTorch from the paper; the released TensorFlow code was read for reference only and not run.</p>
+          <p id="rep-c6"></p>
+          <p id="rep-c8"></p>
+        </details>
+        <details>
+          <summary>Methods and limits</summary>
+          <p id="lim-c9"></p>
+          <p id="lim-c7"></p>
+          <p>The control takes its ratio from the learned run of the same trial, so it uses the clean validation set only through that one number. A control tuned over the ratio directly was not run. One setting was tested, so the result says nothing yet about other imbalance levels or about label noise.</p>
+        </details>
+        <details>
+          <summary>Evidence and claims</summary>
+          <p>Every number on this page comes from the study's claim list, built from validated result files. A separately written validator recomputed the primary result from the saved per-image predictions.</p>
+          <ol id="claims-list" class="claims"></ol>
+          <p class="note" id="provenance"></p>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: Mengye Ren, Wenyuan Zeng, Bin Yang, Raquel Urtasun, "Learning to Reweight Examples for Robust Deep Learning", ICML 2018, <a href="https://arxiv.org/abs/1803.09050">arXiv 1803.09050</a>.</li>
+            <li>Data: the MNIST database of handwritten digits (Yann LeCun, Corinna Cortes, Christopher Burges).</li>
+            <li>Released code: Uber's learning-to-reweight repository, under a non-commercial license; read for reference, not copied or run.</li>
+            <li>Design review notes follow the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Learning to Reweight Examples for Robust Deep Learning"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/reweighting-mass-control">Source and supplied research evidence</a></p></body>
+</html>

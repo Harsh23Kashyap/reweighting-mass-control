@@ -1,0 +1,3 @@
+{"trial": 0, "method": "ours", "returncode": 0, "seconds": 476.399, "stdout": "{\"method\": \"ours\", \"trial\": 0, \"test_error\": 0.029999971389770508, \"seconds\": 475.1}"}
+{"trial": 0, "method": "baseline", "returncode": 0, "seconds": 327.631, "stdout": "{\"method\": \"baseline\", \"trial\": 0, \"test_error\": 0.2639999985694885, \"seconds\": 326.5}"}
+{"trial": 0, "method": "massmatch", "returncode": 0, "seconds": 323.431, "stdout": "{\"method\": \"massmatch\", \"trial\": 0, \"test_error\": 0.12599998712539673, \"seconds\": 322.2}"}

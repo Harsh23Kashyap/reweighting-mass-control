@@ -1,0 +1,37 @@
+{
+  "paper": {
+    "title": "Learning to Reweight Examples for Robust Deep Learning",
+    "version": "arXiv 1803.09050v3",
+    "url": "https://arxiv.org/abs/1803.09050",
+    "pdf_sha256": "55976d603d1ef3620a1b0289f27a5f51abfb60fa0a00f1a2f12364bc146cd88b"
+  },
+  "depth": "express",
+  "sections_read": ["Abstract", "1 Introduction", "2 Related Work", "3 Learning to Reweight Examples (3.1 to 3.4, Algorithm 1)", "4 Experiments intro", "4.1 MNIST data imbalance experiments", "Figure 1", "Figure 2", "4.3 Results and Discussion (MNIST and mechanism paragraphs)", "5 Conclusion"],
+  "pages_total": 13,
+  "pages_read": 7,
+  "pages_skimmed": 6,
+  "figures_total": 9,
+  "figures_inspected": ["Figure 1 (computation graph, text)", "Figure 2 (MNIST 4-9 error vs majority proportion, page 6 rendered as image)", "Table 1 (seen on page 6 image, not reproduced)"],
+  "code": {
+    "repo": "https://github.com/uber-research/learning-to-reweight-examples",
+    "commit": "0b616c99ecf8a1c99925322167694272a966ed00",
+    "license": "Uber Non-Commercial License (custom); TensorFlow-derived files under Apache 2.0 per NOTICE",
+    "files_read": [
+      {"path": "mnist/reweight.py", "lines": 192},
+      {"path": "mnist/mnist_train.py", "lines": 441},
+      {"path": "LICENSE", "lines": 43},
+      {"path": "NOTICE", "lines": 25}
+    ]
+  },
+  "excluded": [
+    {"path": "cifar/", "reason": "CIFAR noisy-label experiments are not reproduced"},
+    {"path": "mnist/mnist.py", "reason": "dataset loader; only next_batch location noted, replaced by a local loader"},
+    {"path": "pages 7, 9 to 13", "reason": "CIFAR figures, references and appendix proofs, skimmed; nothing claimed from them"}
+  ],
+  "open_questions": [
+    "Paper text says 8,000 steps for all methods; code runs 4,000 for the reweighted model and 8,000 for baselines. Which produced Figure 2?",
+    "Paper says SGD; code uses momentum 0.9 with the learning rate halved at mid-training.",
+    "Figure 2 exact values and error-bar definition are not given in text; only plot readings are available.",
+    "The text says 200:1 imbalance; the largest plotted proportion is 99.5%, which is 199:1."
+  ]
+}

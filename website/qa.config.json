@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["reweight-ticket-prefs"],
+  "steps": [
+    {"name": "choose trial 2", "actions": [{"click": "[data-trial='2']"}], "expect": [{"text": ["#compare", "Trial 2: test error 15.8%"]}, {"count": ["#sheet rect.cell", 500]}]},
+    {"name": "choose trial 4", "actions": [{"click": "[data-trial='4']"}], "expect": [{"text": ["#compare", "29 were right only under the learned weights and 1 only"]}]},
+    {"name": "open the paper", "actions": [{"click": "details:first-of-type summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "[data-trial='3']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

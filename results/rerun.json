@@ -1,0 +1,54 @@
+{
+ "label": "clean rerun",
+ "partial": true,
+ "scope": "3 of 21 evaluation runs rerun (trials [0], 3 methods each)",
+ "environment": "same locked environment/.venv (no rebuild), python -B, PYTHONDONTWRITEBYTECODE=1, TORCH_HOME and XDG_CACHE_HOME pointed at an empty directory",
+ "commands": [
+  "validate/rerun_trials.py --cohort eval --trials 0 --run-dir results/rerun-1",
+  "validate/rerun_trials.py is scripts/run.py plus a --trials filter, nothing else changed"
+ ],
+ "compared": [
+  {
+   "run": "ours-trial0",
+   "original_pp": 2.999997138977051,
+   "rerun_pp": 2.999997138977051,
+   "abs_diff_pp": 0.0,
+   "within_1pp": true
+  },
+  {
+   "run": "baseline-trial0",
+   "original_pp": 26.399999856948853,
+   "rerun_pp": 26.399999856948853,
+   "abs_diff_pp": 0.0,
+   "within_1pp": true
+  },
+  {
+   "run": "massmatch-trial0",
+   "original_pp": 12.599998712539673,
+   "rerun_pp": 12.599998712539673,
+   "abs_diff_pp": 0.0,
+   "within_1pp": true
+  }
+ ],
+ "excluded_fields": [
+  "seconds",
+  "receipts",
+  "progress.jsonl timings"
+ ],
+ "tolerances": {
+  "per_trial_test_error_pp": 1.0,
+  "per_trial_paired_diff_sign": "same",
+  "mean_diff_pp": "not checked, needs all 7 trials"
+ },
+ "matched": true,
+ "differences": [],
+ "unrun_trials": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "unrun_command": "cd ../../toolkit && PYTHONDONTWRITEBYTECODE=1 XDG_CACHE_HOME=./results/rerun-cache TORCH_HOME=./results/rerun-cache python3 -m prt heavy -- ./environment/.venv/bin/python -B ./validate/rerun_trials.py --cohort eval --trials 1 2 3 4 5 6 --run-dir ./results/rerun-2"
+}

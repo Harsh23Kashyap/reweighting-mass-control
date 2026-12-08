@@ -1,0 +1,81 @@
+{
+ "run_dir": "results/eval-run",
+ "trials_used": 7,
+ "trials_planned": 7,
+ "missing_trials": [],
+ "per_trial": [
+  {
+   "trial": 0,
+   "ours_error_pct": 3.0,
+   "massmatch_error_pct": 12.6,
+   "baseline_error_pct": 26.4,
+   "diff_massmatch_minus_ours_pp": 9.6,
+   "discordant": 68,
+   "ratio_r": 2489.498190749862
+  },
+  {
+   "trial": 1,
+   "ours_error_pct": 2.2,
+   "massmatch_error_pct": 8.4,
+   "baseline_error_pct": 26.6,
+   "diff_massmatch_minus_ours_pp": 6.2,
+   "discordant": 51,
+   "ratio_r": 873.250404952921
+  },
+  {
+   "trial": 2,
+   "ours_error_pct": 15.8,
+   "massmatch_error_pct": 12.6,
+   "baseline_error_pct": 26.2,
+   "diff_massmatch_minus_ours_pp": -3.2,
+   "discordant": 136,
+   "ratio_r": 743.3115810871923
+  },
+  {
+   "trial": 3,
+   "ours_error_pct": 2.8,
+   "massmatch_error_pct": 13.4,
+   "baseline_error_pct": 32.6,
+   "diff_massmatch_minus_ours_pp": 10.6,
+   "discordant": 67,
+   "ratio_r": 133.3049601997642
+  },
+  {
+   "trial": 4,
+   "ours_error_pct": 4.8,
+   "massmatch_error_pct": 10.4,
+   "baseline_error_pct": 23.2,
+   "diff_massmatch_minus_ours_pp": 5.6,
+   "discordant": 30,
+   "ratio_r": 81.36023124491666
+  },
+  {
+   "trial": 5,
+   "ours_error_pct": 3.8,
+   "massmatch_error_pct": 10.4,
+   "baseline_error_pct": 25.2,
+   "diff_massmatch_minus_ours_pp": 6.6,
+   "discordant": 51,
+   "ratio_r": 1174.7124814419335
+  },
+  {
+   "trial": 6,
+   "ours_error_pct": 4.6,
+   "massmatch_error_pct": 10.4,
+   "baseline_error_pct": 24.2,
+   "diff_massmatch_minus_ours_pp": 5.8,
+   "discordant": 55,
+   "ratio_r": 853.9706485419605
+  }
+ ],
+ "discordant_total": 458,
+ "median_ratio_r": 853.9706485419605,
+ "mean_diff_pp": 5.886,
+ "ci95": [
+  1.762,
+  10.009
+ ],
+ "sign_test_p": 0.125,
+ "outcome": "H1 target met",
+ "mechanism_tested": true
+}

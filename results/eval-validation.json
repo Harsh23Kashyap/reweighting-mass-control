@@ -1,0 +1,209 @@
+{
+ "validator": "validate/validate_eval.py",
+ "inputs": {
+  "results/primary-endpoint.json": "739f150d828d09952abc5e1af258596cbc7d145d8b8287e640f0bd9c6b79d21d",
+  "results/eval-run/baseline-trial0.json": "f54cfb66982dfb342d09babdafcbfc8fc54e983fa0c0fb78a8a57e3cfb6ded5d",
+  "results/eval-run/baseline-trial1.json": "c89d5c9a2bca6c7cc84e7bd64c8edd12f822962560877d6266bf6ccb6d93c04b",
+  "results/eval-run/baseline-trial2.json": "401814c828902c1211f7fac5287125090cacef6c005528639eaf55f9c52a5389",
+  "results/eval-run/baseline-trial3.json": "e340a58b2ef5dfcf9a68a97f477da5776f91985cc452642a69ba7f4f184ec29e",
+  "results/eval-run/baseline-trial4.json": "75e8cc801c9e1bb6c5a19031e0c8506159b87338f579ed7f0ac89ad06b86911a",
+  "results/eval-run/baseline-trial5.json": "1dc409b3ddf8b84e79e4e9269d28bbbccfad7cecd7bb62ac22655f3d5ff1f8a1",
+  "results/eval-run/baseline-trial6.json": "f71ac494a3a71b5329861985e67270482e3cbfdc3f1c2d46db421ac576bd8c70",
+  "results/eval-run/massmatch-trial0.json": "852b5fdf70345d74258322b46a5f84b2b7742ba84feb2defec752d328f744241",
+  "results/eval-run/massmatch-trial1.json": "d55d07b1318b40dd13b7992609932f73bf0c990282a2be567d3ca97e0a3063f9",
+  "results/eval-run/massmatch-trial2.json": "a292e87186fb7d8dec3342f2f278e88f769421e49350f8462f26221fd5277c7e",
+  "results/eval-run/massmatch-trial3.json": "63482c377ef5c5e8b071d94d315a711afb620ac28a3a8868fc55f19b12aa89c4",
+  "results/eval-run/massmatch-trial4.json": "3ac859394dab2603ff68e23b350cba59d826030d1600d7faa54eb5446181386e",
+  "results/eval-run/massmatch-trial5.json": "3d6799da13086637d9c72a1da9336931721a01cc03ca80464d8c02cc8953430d",
+  "results/eval-run/massmatch-trial6.json": "14102b509aa3d78d26003e14b9bc893161ee1d9f2982e3a4ede57b224764e868",
+  "results/eval-run/ours-trial0.json": "0af85a43ee0a98e004c77582a77cee8fa937f0fab44fbfde11056f2084ff3fe3",
+  "results/eval-run/ours-trial1.json": "3fdbd80fae0180b0923f5fb1fd15634abc1ed87c333da5658e1a041c4504d4a2",
+  "results/eval-run/ours-trial2.json": "4dc142d2d06d3382cc1cf0476d70fbd90c953181884032898e45ee7cee2a6c8e",
+  "results/eval-run/ours-trial3.json": "1be20f04810df1d42b4ab78033f901f6504c479e5760d76b5b3e15fe816e8eef",
+  "results/eval-run/ours-trial4.json": "66c2dd226601d7ec771ead7412978f684d53c023fe5b8750b491356e71b9eddc",
+  "results/eval-run/ours-trial5.json": "436a6df9ad6ac63d6c9cad517981d539ffbe2c61ce103226cb93ed9d1b69a873",
+  "results/eval-run/ours-trial6.json": "17a4fb5ceb2bec2fa80a7b75973f125028537664382e13c550f193744a23c2bd",
+  "results/eval-run/progress.jsonl": "a9bd6b9be0122e0f52d1d9fb99af47677c7bb2e3868e173821e6691339b7d4bb"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "membership: 21 run files, 7 trials x 3 methods",
+   "ok": true,
+   "detail": "21 of 21 present"
+  },
+  {
+   "name": "receipts: 21, all exit 0, not timed out",
+   "ok": true,
+   "detail": "21 receipts"
+  },
+  {
+   "name": "progress.jsonl: 21 lines, each (trial, method) once",
+   "ok": true,
+   "detail": "21 lines"
+  },
+  {
+   "name": "identity: method, trial, seed rule, steps, pos_ratio; error from 500 predictions; receipt agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r defined and positive for every trial",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "per-trial counts match primary-endpoint.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "trials used 7 of 7, none missing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mean paired difference matches",
+   "ok": true,
+   "detail": "5.886 vs 5.886"
+  },
+  {
+   "name": "95% t interval matches",
+   "ok": true,
+   "detail": "[1.762, 10.009] vs [1.762, 10.009]"
+  },
+  {
+   "name": "sign test p matches",
+   "ok": true,
+   "detail": "0.1250"
+  },
+  {
+   "name": "discordant total matches and meets floor of 20",
+   "ok": true,
+   "detail": "458"
+  },
+  {
+   "name": "median r matches; mechanism label matches",
+   "ok": true,
+   "detail": "854.0"
+  },
+  {
+   "name": "outcome label matches protocol rule",
+   "ok": true,
+   "detail": "H1 target met"
+  },
+  {
+   "name": "seal: 8 sealed files match freeze.json hashes",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "splits: not checked from outputs",
+   "ok": true,
+   "detail": "run files hold no split indices; only seed rule and 500-image test length are checked"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two test predictions within one run",
+   "rejected": true
+  },
+  {
+   "name": "score change of 1 point in one run file",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one run",
+   "rejected": true
+  },
+  {
+   "name": "label flip of one test prediction",
+   "rejected": true
+  },
+  {
+   "name": "swap two trials' run files",
+   "rejected": true
+  },
+  {
+   "name": "reported outcome label changed",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 5.8857,
+  "ci95": [
+   1.7623,
+   10.0091
+  ],
+  "sd": 4.4585,
+  "sign_test_p": 0.125,
+  "discordant_total": 458,
+  "median_r": 853.9706485419605,
+  "outcome": "H1 target met",
+  "per_trial": [
+   {
+    "trial": 0,
+    "ours": 3.0,
+    "massmatch": 12.6,
+    "baseline": 26.4,
+    "diff": 9.6,
+    "discordant": 68,
+    "r": 2489.4982
+   },
+   {
+    "trial": 1,
+    "ours": 2.2,
+    "massmatch": 8.4,
+    "baseline": 26.6,
+    "diff": 6.2,
+    "discordant": 51,
+    "r": 873.2504
+   },
+   {
+    "trial": 2,
+    "ours": 15.8,
+    "massmatch": 12.6,
+    "baseline": 26.2,
+    "diff": -3.2,
+    "discordant": 136,
+    "r": 743.3116
+   },
+   {
+    "trial": 3,
+    "ours": 2.8,
+    "massmatch": 13.4,
+    "baseline": 32.6,
+    "diff": 10.6,
+    "discordant": 67,
+    "r": 133.305
+   },
+   {
+    "trial": 4,
+    "ours": 4.8,
+    "massmatch": 10.4,
+    "baseline": 23.2,
+    "diff": 5.6,
+    "discordant": 30,
+    "r": 81.3602
+   },
+   {
+    "trial": 5,
+    "ours": 3.8,
+    "massmatch": 10.4,
+    "baseline": 25.2,
+    "diff": 6.6,
+    "discordant": 51,
+    "r": 1174.7125
+   },
+   {
+    "trial": 6,
+    "ours": 4.6,
+    "massmatch": 10.4,
+    "baseline": 24.2,
+    "diff": 5.8,
+    "discordant": 55,
+    "r": 853.9706
+   }
+  ]
+ }
+}

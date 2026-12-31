@@ -66,7 +66,7 @@ Full detail: FINDINGS.md, CLAIMS.md, BASELINE_FIDELITY.md.
 
 Our code: MIT (LICENSE). Data and third-party terms: DATA_AND_LICENSES.md and THIRD_PARTY_NOTICES.md. The released TensorFlow code (Uber Non-Commercial License) was read as a reference and is not included.
 
-Written with AI assistance and checked by the author. Not affiliated with or endorsed by the paper's authors or their institutions.
+Not affiliated with or endorsed by the paper's authors or their institutions.
 
 ## Running the scripts from this repository
 

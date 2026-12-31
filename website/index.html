@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <title>Learned example weights against a fixed class weight of the same size</title>
   <meta name="description" content="An independent check of Learning to Reweight Examples on MNIST 4 vs 9 at a 99.5% majority, with a mass-matched fixed-weight control.">
@@ -13,14 +12,15 @@
   <main id="main">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
-      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <p>Couldn’t load the saved results. Check your connection and try again.</p>
       <button id="retry" type="button">Retry</button>
     </div>
     <div id="app" hidden>
       <header class="ticket">
         <div class="ticket-left">
           <p class="kicker">Learning to Reweight Examples, checked on MNIST 4 vs 9</p>
-          <h1>Do learned example weights beat a fixed class weight of the same size?</h1>
+          <h1>Do learned weights help when a fixed class weight gets the same budget?</h1>
+      <p><strong>Learned weights cut test error by 5.89 percentage points on average across seven trials. The fixed weight performed better in one trial.</strong></p>
           <p class="lede">The paper showed that weighting each training example by a one-step lookahead on a small clean set rescues a classifier trained on heavily imbalanced data. We asked whether the learned weights matter, or only their overall size.</p>
           <p class="finding" id="finding"></p>
           <p class="control" id="control-result"></p>

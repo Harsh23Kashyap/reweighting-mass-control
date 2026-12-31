@@ -1,5 +1,7 @@
 # Learned reweighting vs a mass-matched fixed weighting on MNIST 4 vs 9
 
+[Open the interactive study](https://harsh23kashyap.github.io/reweighting-mass-control/)
+
 A check of one experiment from "Learning to Reweight Examples for Robust Deep Learning" (Mengye Ren, Wenyuan Zeng, Bin Yang, Raquel Urtasun, ICML 2018, arXiv 1803.09050v3), with one added control.
 
 ## Question

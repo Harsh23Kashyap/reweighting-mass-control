@@ -9,7 +9,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
       <p>Couldn’t load the saved results. Check your connection and try again.</p>
@@ -68,7 +68,7 @@
 
       <section class="disclosures" aria-label="Details">
         <details>
-          <summary>The paper: what it set out to do and its method</summary>
+          <summary>How the original method learns to weight examples</summary>
           <p>Ren, Zeng, Yang and Urtasun (ICML 2018) set out to train deep networks that survive label noise and class imbalance without hand-tuned weights. At every training step their method takes a tentative gradient step on the current batch, measures how the loss on a small clean, balanced validation set would change, and gives each training example a weight in proportion to how much raising that example's weight would lower the validation loss. Negative weights are clipped to zero and the weights are normalised within the batch. Their imbalance experiment trains a small LeNet to tell MNIST 4 from 9 with one class rare.</p>
         </details>
         <details>
@@ -79,7 +79,7 @@
           <p id="ext-c5"></p>
         </details>
         <details>
-          <summary>What we reproduced and how close we came</summary>
+          <summary>Which test errors the reproduction matched</summary>
           <p>We reimplemented the method in PyTorch from the paper; the released TensorFlow code was read for reference only and not run.</p>
           <p id="rep-c6"></p>
           <p id="rep-c8"></p>

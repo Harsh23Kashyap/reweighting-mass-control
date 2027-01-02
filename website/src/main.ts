@@ -40,7 +40,7 @@ function counts(t: Trial) {
 function drawChart(trials: Trial[], selected: number): void {
   const host = $("#chart");
   host.replaceChildren();
-  const w = 360, rowH = 30, top = 12, left = 64, right = 16, h = top + rowH * trials.length + 34;
+  const w = 360, rowH = 30, top = 12, left = 94, right = 16, h = top + rowH * trials.length + 34;
   const x = (v: number) => left + (v / 35) * (w - left - right);
   const svg = el("svg", { viewBox: `0 0 ${w} ${h}`, class: "chart-svg", "aria-hidden": "true" });
   for (const tick of [0, 10, 20, 30]) {

@@ -39,7 +39,7 @@ code { font-size: 0.9em; }
 .ticket-right { margin-top: 2rem; }
 .chart-svg { width: 100%; display: block; }
 .grid { stroke: var(--line); stroke-width: 1; }
-.tick, .row-label { fill: var(--muted); font-size: 11px; }
+.tick, .row-label { fill: var(--muted); font-size: 20px; }
 .row-sel { fill: var(--line); }
 .link { stroke: var(--muted); stroke-width: 1; }
 .dot.ours { fill: var(--accent); stroke: var(--accent-text); stroke-width: 1; }

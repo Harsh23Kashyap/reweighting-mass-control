@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <title>Learned example weights against a fixed class weight of the same size</title>
   <meta name="description" content="An independent check of Learning to Reweight Examples on MNIST 4 vs 9 at a 99.5% majority, with a mass-matched fixed-weight control.">
+<style>.opening-jump{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:0.2em}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -20,12 +21,12 @@
         <div class="ticket-left">
           <p class="kicker">Learning to Reweight Examples, checked on MNIST 4 vs 9</p>
           <h1>Do learned weights help when a fixed class weight gets the same budget?</h1>
+          <p><a class="action opening-jump" href="#trials">Inspect a trial and export it</a></p>
       <p><strong>Learned weights cut test error by 5.89 percentage points on average across seven trials. The fixed weight performed better in one trial.</strong></p>
           <p class="lede">The paper showed that weighting each training example by a one-step lookahead on a small clean set rescues a classifier trained on heavily imbalanced data. We asked whether the learned weights matter, or only their overall size.</p>
           <p class="finding" id="finding"></p>
           <p class="control" id="control-result"></p>
           <p class="example" id="example"></p>
-          <p><a class="action" href="#trials">Inspect a trial and export it</a></p>
         </div>
         <figure class="ticket-right chart-panel">
           <figcaption><h2 id="chart-title">Test error per trial, MNIST 4 vs 9 with class 9 at 99.5% of training images</h2></figcaption>
@@ -39,7 +40,7 @@
         </figure>
       </header>
 
-      <section id="trials" aria-labelledby="trials-title">
+      <section id="trials" tabindex="-1" aria-labelledby="trials-title">
         <h2 id="trials-title">Our extension, one trial at a time: which test images each method got right</h2>
         <p class="note">Each square is one of the trial's test images, in the saved order. Class labels were not saved with the predictions, so the sheet does not separate class 4 from class 9.</p>
         <div class="controls">
